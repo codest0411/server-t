@@ -1,0 +1,1 @@
+// Authentication is now handled by Supabase Auth on the frontend. This file is no longer used. 
